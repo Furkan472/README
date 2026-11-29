@@ -11,8 +11,6 @@ Nasıl çalışır: Drone, yere bağlı bir hortum (tethered sistem) ile yerdeki
 
 ##B2. MVP Özellikleri
 
-MVP, projenin temel amacını gerçekleştirebilen en küçük çalışan sürümdür. Drone’un ilk sürümünde mutlaka olması gereken 5 temel yetenek:
-Drone ne yapabilmeli?	Neden gerekli?	Yazılımsal olarak nasıl gerçekleştirilebilir?
 
 1. Hedef yüksekliğe çıkıp havada sabit kalabilmeli	Püskürtme sırasında oluşan geri tepme ve rüzgâr dronu savurmasın, su doğru noktaya gitsin.	Uçuş kontrolcüsünde konum ve irtifa tutma modu (GPS + barometre verisi kullanan PID kontrol).
 
@@ -26,7 +24,6 @@ Drone ne yapabilmeli?	Neden gerekli?	Yazılımsal olarak nasıl gerçekleştiril
 
 ##B3. Flowchart
 
-Aşağıdaki adımlar draw.io veya Excalidraw’da akış şeması olarak çizilecektir (oval: başla/bitir, dikdörtgen: işlem, baklava: karar):
 
 1.	Başla → Sistem kontrolü yap.
 
@@ -89,7 +86,7 @@ Kaynak bileşen	Hedef bileşen	Aktarılan veri
 GPS + barometre	Uçuş kontrolcüsü	Konum ve irtifa bilgisi
 IMU (jiroskop/ivmeölçer)	Uçuş kontrolcüsü	Denge ve eğim verisi
 Uçuş kontrolcüsü	Motorlar	Hız ve devir komutları
-Termal kamera	Yardımcı bilgisayar (Jetson / Raspberry Pi)	Termal görüntü
+Termal kamera	Yardımcı bilgisayar Termal görüntü
 Yardımcı bilgisayar	Uçuş kontrolcüsü	Yangın konumu ve hedef bilgisi
 Uçuş kontrolcüsü	Pompa / vana	Aç-kapat komutu
 Yer su kaynağı	Pompa → Nozul	Hortumla gelen su
